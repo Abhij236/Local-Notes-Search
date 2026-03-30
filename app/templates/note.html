@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ note.title }} - Local Notes Search</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="/">← Back to search</a>
+      <h1>{{ note.title }}</h1>
+      <p class="muted"><code>{{ note.path }}</code></p>
+    </header>
+
+    <main class="note-layout">
+      <article class="note-content markdown-body">
+        {{ rendered_html }}
+      </article>
+
+      <aside class="sidebar">
+        <section>
+          <h3>Outgoing Links</h3>
+          <ul>
+            {% for l in note.outgoing_links %}
+            <li><a href="/note/{{ l.href_path }}">{{ l.title }}</a></li>
+            {% else %}
+            <li class="muted">No outgoing links</li>
+            {% endfor %}
+          </ul>
+        </section>
+
+        <section>
+          <h3>Backlinks</h3>
+          <ul>
+            {% for l in note.backlinks %}
+            <li><a href="/note/{{ l.href_path }}">{{ l.title }}</a></li>
+            {% else %}
+            <li class="muted">No backlinks</li>
+            {% endfor %}
+          </ul>
+        </section>
+
+        <section>
+          <h3>Related Notes</h3>
+          <ul>
+            {% for l in note.related %}
+            <li><a href="/note/{{ l.href_path }}">{{ l.title }}</a></li>
+            {% else %}
+            <li class="muted">No related notes</li>
+            {% endfor %}
+          </ul>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>

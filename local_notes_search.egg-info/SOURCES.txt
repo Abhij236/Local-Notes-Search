@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+app/__init__.py
+app/config.py
+app/db.py
+app/indexer.py
+app/links.py
+app/main.py
+app/search.py
+local_notes_search.egg-info/PKG-INFO
+local_notes_search.egg-info/SOURCES.txt
+local_notes_search.egg-info/dependency_links.txt
+local_notes_search.egg-info/requires.txt
+local_notes_search.egg-info/top_level.txt
+tests/test_indexer.py
+tests/test_links.py
+tests/test_search.py

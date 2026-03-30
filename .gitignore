@@ -1,0 +1,4 @@
+.pytest_cache
+.venv
+project_overview.md
+.git

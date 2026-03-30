@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  line-height: 1.45;
+}
+
+.muted {
+  opacity: 0.75;
+}
+
+.controls {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #6664;
+  border-radius: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+input,
+select,
+button {
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid #6666;
+  font: inherit;
+}
+
+input {
+  flex: 1;
+}
+
+.results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.results li {
+  margin-bottom: 0.8rem;
+  border: 1px solid #6664;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.results .meta {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+mark {
+  background: #ffeb3b;
+  color: #111;
+}
+
+.note-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 1rem;
+}
+
+.note-content {
+  border: 1px solid #6664;
+  border-radius: 8px;
+  padding: 1rem;
+  overflow: auto;
+}
+
+.sidebar section {
+  border: 1px solid #6664;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .note-layout {
+    grid-template-columns: 1fr;
+  }
+}
